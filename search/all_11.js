@@ -1,0 +1,23 @@
+var searchData=
+[
+  ['saturn_0',['Saturn',['../_ephemeris_8cs.html#a57865cafa61a0ceb4765ab19146ba6d3a233ea1805dab5120a0ecc49b71a48063',1,'Ephemeris.cs']]],
+  ['segments_1',['segments',['../class_horizon_image_ring.html#a052f9d573c4feb865e90df8830d49019',1,'HorizonImageRing']]],
+  ['showbelowfov_2',['showBelowFov',['../class_body_sprites_1_1_entry.html#a10f92dd1a79b1e8390c0ba4a2a78010e',1,'BodySprites::Entry']]],
+  ['size_3',['size',['../class_bottom_buttons.html#a435c0dc89c1541afdd2ac2f9d9383dcb',1,'BottomButtons']]],
+  ['sizedeg_4',['SizeDeg',['../struct_star_visual.html#a4a880ed349ab7e8020d30c1f30923eb4',1,'StarVisual']]],
+  ['sizemultiplier_5',['sizeMultiplier',['../class_body_sprites_1_1_entry.html#aac6adf315ce8352f894ea72de9dfab91',1,'BodySprites::Entry']]],
+  ['skrot_6',['Skrot',['../class_konstelacja.html#a7e4f0f432314e78dbde0268c78895f74',1,'Konstelacja']]],
+  ['skybuilder_7',['SkyBuilder',['../class_sky_builder.html',1,'']]],
+  ['skybuilder_2ecs_8',['SkyBuilder.cs',['../_sky_builder_8cs.html',1,'']]],
+  ['skycameracontroller_9',['SkyCameraController',['../class_sky_camera_controller.html',1,'']]],
+  ['skycameracontroller_2ecs_10',['SkyCameraController.cs',['../_sky_camera_controller_8cs.html',1,'']]],
+  ['skytest_11',['SkyTest',['../class_sky_test.html',1,'']]],
+  ['skytest_2ecs_12',['SkyTest.cs',['../_sky_test_8cs.html',1,'']]],
+  ['solarsystemobjects_2ecs_13',['SolarSystemObjects.cs',['../_solar_system_objects_8cs.html',1,'']]],
+  ['spacing_14',['spacing',['../class_bottom_buttons.html#ab453d5fc9019d7006950b05dae611d2c',1,'BottomButtons']]],
+  ['spect_15',['Spect',['../class_gwiazda.html#a5cd162e0a4dbb81638ad1e473b2115c9',1,'Gwiazda']]],
+  ['starfield_16',['StarField',['../class_star_field.html',1,'']]],
+  ['starfield_2ecs_17',['StarField.cs',['../_star_field_8cs.html',1,'']]],
+  ['starvisual_18',['StarVisual',['../struct_star_visual.html',1,'']]],
+  ['sun_19',['Sun',['../_ephemeris_8cs.html#a57865cafa61a0ceb4765ab19146ba6d3aef6572e4cd58bb39a3f4e82fc64fe9f0',1,'Ephemeris.cs']]]
+];
